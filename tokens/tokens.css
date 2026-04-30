@@ -1,0 +1,170 @@
+/* ================================================================
+ *  SellSnap Design Tokens
+ *  AUTO-GENERATED — do not edit by hand.
+ *  Source:  color-tokens.json  ·  design-tokens.tokens.json
+ *  Script:  tokens/generate-tokens.js
+ * ================================================================ */
+
+:root {
+  /* ─── Light Theme Color Roles ─── */
+  --color-primary: hsl(221, 83%, 53%);
+  --color-on-primary: hsl(0, 0%, 100%);
+  --color-primary-container: hsl(230, 100%, 93%);
+  --color-on-primary-container: hsl(218, 100%, 33%);
+  --color-secondary: hsl(263, 77%, 54%);
+  --color-on-secondary: hsl(0, 0%, 100%);
+  --color-secondary-container: hsl(263, 100%, 93%);
+  --color-on-secondary-container: hsl(267, 100%, 39%);
+  --color-tertiary: hsl(201, 14%, 36%);
+  --color-on-tertiary: hsl(0, 0%, 100%);
+  --color-tertiary-container: hsl(203, 49%, 88%);
+  --color-on-tertiary-container: hsl(202, 18%, 27%);
+  --color-error: hsl(356, 76%, 41%);
+  --color-on-error: hsl(0, 0%, 100%);
+  --color-error-container: hsl(4, 100%, 92%);
+  --color-on-error-container: hsl(352, 100%, 29%);
+  --color-background: hsl(257, 100%, 99%);
+  --color-on-background: hsl(222, 41%, 13%);
+  --color-surface: hsl(257, 100%, 99%);
+  --color-on-surface: hsl(222, 41%, 13%);
+  --color-surface-variant: hsl(216, 91%, 91%);
+  --color-on-surface-variant: hsl(213, 24%, 29%);
+  --color-outline: hsl(215, 15%, 48%);
+  --color-outline-variant: hsl(215, 40%, 80%);
+  --color-inverse-surface: hsl(222, 25%, 21%);
+  --color-inverse-on-surface: hsl(230, 100%, 96%);
+  --color-inverse-primary: hsl(226, 100%, 85%);
+  --color-surface-dim: hsl(227, 58%, 89%);
+  --color-surface-bright: hsl(257, 100%, 99%);
+  --color-surface-container-lowest: hsl(0, 0%, 100%);
+  --color-surface-container-low: hsl(235, 100%, 97%);
+  --color-surface-container: hsl(229, 100%, 96%);
+  --color-surface-container-high: hsl(226, 100%, 94%);
+  --color-surface-container-highest: hsl(230, 100%, 96%);
+
+  /* ─── Typography Tokens ─── */
+
+  /* display */
+  --typo-display-large-font-size: 57px;
+  --typo-display-large-font-family: 'Inter', sans-serif;
+  --typo-display-large-font-weight: 400;
+  --typo-display-large-line-height: 64px;
+  --typo-display-large-letter-spacing: 0;
+  --typo-display-medium-font-size: 45px;
+  --typo-display-medium-font-family: 'Inter', sans-serif;
+  --typo-display-medium-font-weight: 400;
+  --typo-display-medium-line-height: 52px;
+  --typo-display-medium-letter-spacing: 0;
+  --typo-display-small-font-size: 36px;
+  --typo-display-small-font-family: 'Inter', sans-serif;
+  --typo-display-small-font-weight: 400;
+  --typo-display-small-line-height: 44px;
+  --typo-display-small-letter-spacing: 0;
+
+  /* headline */
+  --typo-headline-large-font-size: 32px;
+  --typo-headline-large-font-family: 'Inter', sans-serif;
+  --typo-headline-large-font-weight: 400;
+  --typo-headline-large-line-height: 40px;
+  --typo-headline-large-letter-spacing: 0;
+  --typo-headline-medium-font-size: 28px;
+  --typo-headline-medium-font-family: 'Inter', sans-serif;
+  --typo-headline-medium-font-weight: 400;
+  --typo-headline-medium-line-height: 36px;
+  --typo-headline-medium-letter-spacing: 0;
+  --typo-headline-small-font-size: 24px;
+  --typo-headline-small-font-family: 'Inter', sans-serif;
+  --typo-headline-small-font-weight: 400;
+  --typo-headline-small-line-height: 32px;
+  --typo-headline-small-letter-spacing: 0;
+
+  /* title */
+  --typo-title-large-font-size: 22px;
+  --typo-title-large-font-family: 'Inter', sans-serif;
+  --typo-title-large-font-weight: 400;
+  --typo-title-large-line-height: 28px;
+  --typo-title-large-letter-spacing: 0;
+  --typo-title-medium-font-size: 16px;
+  --typo-title-medium-font-family: 'Inter', sans-serif;
+  --typo-title-medium-font-weight: 400;
+  --typo-title-medium-line-height: 24px;
+  --typo-title-medium-letter-spacing: 0;
+  --typo-title-small-font-size: 14px;
+  --typo-title-small-font-family: 'Inter', sans-serif;
+  --typo-title-small-font-weight: 400;
+  --typo-title-small-line-height: 20px;
+  --typo-title-small-letter-spacing: 0;
+
+  /* body */
+  --typo-body-large-font-size: 16px;
+  --typo-body-large-font-family: 'Inter', sans-serif;
+  --typo-body-large-font-weight: 400;
+  --typo-body-large-line-height: 24px;
+  --typo-body-large-letter-spacing: 0;
+  --typo-body-medium-font-size: 14px;
+  --typo-body-medium-font-family: 'Inter', sans-serif;
+  --typo-body-medium-font-weight: 400;
+  --typo-body-medium-line-height: 20px;
+  --typo-body-medium-letter-spacing: 0;
+  --typo-body-small-font-size: 12px;
+  --typo-body-small-font-family: 'Inter', sans-serif;
+  --typo-body-small-font-weight: 400;
+  --typo-body-small-line-height: 16px;
+  --typo-body-small-letter-spacing: 0.012em;
+
+  /* label */
+  --typo-label-large-font-size: 14px;
+  --typo-label-large-font-family: 'Inter', sans-serif;
+  --typo-label-large-font-weight: 500;
+  --typo-label-large-line-height: 20px;
+  --typo-label-large-letter-spacing: 0.014em;
+  --typo-label-medium-font-size: 12px;
+  --typo-label-medium-font-family: 'Inter', sans-serif;
+  --typo-label-medium-font-weight: 500;
+  --typo-label-medium-line-height: 16px;
+  --typo-label-medium-letter-spacing: 0.012em;
+  --typo-label-small-font-size: 11px;
+  --typo-label-small-font-family: 'Inter', sans-serif;
+  --typo-label-small-font-weight: 500;
+  --typo-label-small-line-height: 16px;
+  --typo-label-small-letter-spacing: 0.011em;
+}
+
+/* Dark theme override */
+[data-theme="dark"] {
+  /* ─── Dark Theme Color Roles ─── */
+  --color-primary: hsl(221, 83%, 53%);
+  --color-on-primary: hsl(219, 100%, 23%);
+  --color-primary-container: hsl(218, 100%, 33%);
+  --color-on-primary-container: hsl(230, 100%, 93%);
+  --color-secondary: hsl(230, 100%, 93%);
+  --color-on-secondary: hsl(266, 100%, 28%);
+  --color-secondary-container: hsl(267, 100%, 39%);
+  --color-on-secondary-container: hsl(263, 100%, 93%);
+  --color-tertiary: hsl(203, 49%, 88%);
+  --color-on-tertiary: hsl(199, 27%, 18%);
+  --color-tertiary-container: hsl(202, 18%, 27%);
+  --color-on-tertiary-container: hsl(203, 49%, 88%);
+  --color-error: hsl(4, 100%, 92%);
+  --color-on-error: hsl(352, 100%, 29%);
+  --color-error-container: hsl(352, 100%, 29%);
+  --color-on-error-container: hsl(4, 100%, 92%);
+  --color-background: hsl(225, 18%, 30%);
+  --color-on-background: hsl(227, 80%, 92%);
+  --color-surface: hsl(219, 100%, 23%);
+  --color-on-surface: hsl(227, 80%, 92%);
+  --color-surface-variant: hsl(213, 24%, 29%);
+  --color-on-surface-variant: hsl(215, 40%, 80%);
+  --color-outline: hsl(215, 18%, 59%);
+  --color-outline-variant: hsl(213, 24%, 29%);
+  --color-inverse-surface: hsl(227, 80%, 92%);
+  --color-inverse-on-surface: hsl(222, 25%, 21%);
+  --color-inverse-primary: hsl(217, 100%, 43%);
+  --color-surface-dim: hsl(222, 41%, 13%);
+  --color-surface-bright: hsl(222, 25%, 21%);
+  --color-surface-container-lowest: hsl(222, 41%, 13%);
+  --color-surface-container-low: hsl(222, 41%, 13%);
+  --color-surface-container: hsl(222, 41%, 13%);
+  --color-surface-container-high: hsl(222, 25%, 21%);
+  --color-surface-container-highest: hsl(225, 18%, 30%);
+}
